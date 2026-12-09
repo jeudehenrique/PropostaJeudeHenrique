@@ -1,0 +1,831 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proposta de Parceria | Jeúde Henrique, Gestor de Tráfego Pago</title>
+<meta name="description" content="Proposta de parceria de Jeúde Henrique, gestor de tráfego pago especialista em negócios locais: Meta Ads, Google Ads e Google Meu Negócio.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Jeúde Henrique">
+<meta property="og:title" content="Proposta de Parceria | Jeúde Henrique, Gestor de Tráfego Pago">
+<meta property="og:description" content="Proposta de parceria para negócios locais. Escolha o seu plano e fale comigo.">
+<meta property="og:image" content="https://SEU-DOMINIO.com.br/img/og-proposta.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/jpeg" href="img/logo-jhc-icone.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1a1a1a;
+  --muted:#5b6470;
+  --blue:#0284c5;
+  --blue-l:#00abf5;
+  --blue-d:#005a8f;
+  --grad:linear-gradient(135deg,#00abf5 0%,#005a8f 100%);
+  --shadow-accent:0 8px 32px -8px rgba(2,132,197,.45);
+  --light-bg:#EFF6FA;
+  --dark-bg:#141414;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--light-bg);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+h1,h2,h3,h4{font-family:'Poppins',system-ui,sans-serif;line-height:1.2;letter-spacing:-.01em}
+a{color:inherit}
+ul{list-style:none}
+
+/* ---------- seções: escura / clara alternadas, com o mesmo fundo do site ---------- */
+.container{max-width:1180px;margin:0 auto;padding:0 16px;position:relative;z-index:1}
+section{position:relative;padding:80px 0;overflow:hidden}
+.dark{background:var(--dark-bg);color:#fff}
+.light{background:var(--light-bg);color:var(--ink)}
+.dark::before{content:"";position:absolute;inset:0;background-image:radial-gradient(circle,rgba(125,211,252,.22) 1px,transparent 1.7px);background-size:28px 28px;opacity:.45;pointer-events:none;-webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 92%);mask-image:linear-gradient(180deg,#000 0%,transparent 92%)}
+.dark::after{content:"";position:absolute;inset:0;background:radial-gradient(640px 420px at 14% 18%,rgba(14,165,233,.14),transparent 70%),radial-gradient(560px 380px at 88% 78%,rgba(56,189,248,.1),transparent 70%),linear-gradient(rgba(14,165,233,.05),transparent 24%);pointer-events:none}
+.light::before{content:"";position:absolute;inset:0;background-image:radial-gradient(circle,rgba(2,132,199,.16) 1px,transparent 1.7px);background-size:28px 28px;opacity:.4;pointer-events:none;-webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 92%);mask-image:linear-gradient(180deg,#000 0%,transparent 92%)}
+.light::after{content:"";position:absolute;inset:0;background:radial-gradient(520px 380px at 88% 22%,rgba(2,132,199,.07),transparent 70%),radial-gradient(460px 340px at 8% 85%,rgba(2,132,199,.05),transparent 70%);pointer-events:none}
+
+.h2{font-size:clamp(28px,4vw,44px);font-weight:700;text-align:center}
+.lead{font-size:17px;text-align:center;max-width:720px;margin:14px auto 0;color:var(--muted)}
+.dark .lead{color:rgba(255,255,255,.78)}
+.hl{color:var(--blue)}
+.dark .hl{color:var(--blue-l)}
+.head{margin-bottom:44px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:999px;background:rgba(0,171,245,.1);border:1px solid rgba(0,171,245,.3);color:var(--blue-l);font-size:14.5px;font-weight:500}
+.chip i{width:8px;height:8px;border-radius:50%;background:var(--blue-l);box-shadow:0 0 10px var(--blue-l)}
+
+/* ---------- cards: dark = translúcido com borda clara; light = branco com sombra azul ---------- */
+.glass{background:rgba(255,255,255,.03);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);border:1px solid rgba(255,255,255,.1);border-radius:16px;transition:border-color .25s,transform .25s}
+.glass:hover{border-color:rgba(0,171,245,.45);transform:translateY(-3px)}
+.lcard{background:#fff;border:1px solid rgba(0,171,245,.25);box-shadow:0 12px 32px -14px rgba(0,140,220,.35);border-radius:24px}
+
+/* ---------- botões ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 26px;border-radius:12px;background:var(--grad);color:#fff;text-decoration:none;font-family:'Inter',sans-serif;font-weight:700;font-size:15.5px;box-shadow:var(--shadow-accent);transition:transform .2s,box-shadow .2s;border:0;cursor:pointer}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 36px -8px rgba(2,132,197,.6)}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* ---------- cabeçalho ---------- */
+.top{background:rgba(20,20,20,.9);padding:14px 0;position:relative;z-index:5;border-bottom:1px solid rgba(255,255,255,.08)}
+.top .container{display:flex;align-items:center;justify-content:space-between}
+.top img{height:44px;width:auto}
+.top span{font-size:13px;color:rgba(255,255,255,.7);letter-spacing:.5px}
+
+/* ---------- 1. capa (escura) ---------- */
+#inicio{padding:88px 0 80px;text-align:center}
+#inicio h1{font-size:clamp(32px,6.4vw,78px);font-weight:700;letter-spacing:-.02em;margin-top:24px}
+#inicio h1 .hl{display:block;color:var(--blue-l)}
+#inicio .sub{font-family:'Poppins',sans-serif;font-size:clamp(19px,2.2vw,26px);font-weight:500;color:rgba(255,255,255,.92);margin-top:14px}
+#inicio .desc{max-width:720px;margin:20px auto 0;color:rgba(255,255,255,.8);font-size:17px}
+#inicio .btn{margin-top:32px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:900px;margin:56px auto 0}
+.stat{padding:24px 14px}
+.stat b{display:block;font-family:'Poppins',sans-serif;font-size:clamp(24px,3.2vw,34px);font-weight:700;color:var(--blue-l);line-height:1.1}
+.stat span{display:block;font-size:14px;color:rgba(255,255,255,.8);margin-top:6px}
+
+/* ---------- 2. quem somos (clara) ---------- */
+.grid2{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
+.pic{border-radius:24px;overflow:hidden;box-shadow:0 12px 32px -14px rgba(0,140,220,.35);border:1px solid rgba(0,171,245,.25)}
+.pic img{width:100%;height:100%;object-fit:cover}
+.quem h2{font-size:clamp(28px,3.6vw,40px);font-weight:700}
+.quem .who{font-family:'Poppins',sans-serif;font-weight:600;font-size:20px;margin-top:20px}
+.quem .who small{display:block;font-family:'Inter',sans-serif;font-weight:500;font-size:14.5px;color:var(--muted)}
+.quem p.t{margin-top:16px;color:#333;font-size:16.5px}
+.quem .bar{width:96px;height:4px;border-radius:4px;background:var(--grad);margin-top:24px}
+
+/* ---------- 3. o que vamos fazer (escura) ---------- */
+.objetivo{max-width:760px;margin:0 auto 40px;text-align:center;color:rgba(255,255,255,.85);font-size:17px}
+.objetivo b{color:#fff}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.step{padding:26px 22px;position:relative}
+.step .n{width:46px;height:46px;border-radius:12px;background:var(--grad);display:grid;place-items:center;color:#fff;font-family:'Poppins',sans-serif;font-weight:700;font-size:18px;box-shadow:var(--shadow-accent)}
+.step h3{font-size:17px;font-weight:700;margin-top:18px}
+.step p{font-size:15px;color:rgba(255,255,255,.75);margin-top:8px}
+.step.res{background:var(--grad);border-color:transparent;box-shadow:var(--shadow-accent)}
+.step.res:hover{border-color:transparent}
+.step.res p{color:rgba(255,255,255,.95)}
+.step.res .n{background:rgba(255,255,255,.18);box-shadow:none}
+
+/* ---------- 4. empresas que confiaram (clara) ---------- */
+.carousel{position:relative;overflow-x:auto;overflow-y:hidden;cursor:grab;touch-action:pan-x pan-y;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+.carousel::-webkit-scrollbar{display:none}
+.carousel .track{display:flex;gap:20px;width:max-content;padding:6px 0 10px}
+.lmq{overflow-x:auto;overflow-y:hidden;cursor:grab;touch-action:pan-x pan-y;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+.lmq::-webkit-scrollbar{display:none}
+.lmq .logos{display:flex;gap:16px;width:max-content;padding:6px 0}
+.logo{flex:none;width:170px;background:transparent;text-align:center}
+.logo .c{width:120px;height:120px;margin:0 auto;display:flex;align-items:center;justify-content:center}
+.logo img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 12px 18px rgba(0,120,190,.22))}
+.logo span{display:block;margin-top:14px;font-size:12px;font-weight:600;letter-spacing:1px;color:var(--muted)}
+
+/* ---------- 5. resultados (escura) ---------- */
+.slide{width:340px;flex:none;padding:20px;display:flex;flex-direction:column}
+.slide .tag{font-size:11.5px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--blue-l)}
+.slide h3{font-size:18px;font-weight:700;margin-top:6px;color:#fff}
+.slide .shot{margin-top:14px;border-radius:12px;overflow:hidden;background:#0d0d0d;aspect-ratio:16/10;border:1px solid rgba(255,255,255,.08)}
+.slide .shot img{width:100%;height:100%;object-fit:cover}
+.slide p{font-size:14.5px;color:rgba(255,255,255,.78);margin-top:12px;line-height:1.55}
+.resnote{font-size:14px;color:rgba(255,255,255,.65);text-align:center;margin-top:20px}
+
+/* ---------- 6. feedbacks (clara) ---------- */
+.fbwrap .carousel + .carousel{margin-top:24px}
+.gr{width:330px;flex:none;padding:22px;display:flex;flex-direction:column}
+.gr .gh{display:flex;align-items:center;gap:12px}
+.gr .av{width:44px;height:44px;border-radius:50%;background:var(--grad);color:#fff;display:grid;place-items:center;font-family:'Poppins',sans-serif;font-weight:700;flex:none;overflow:hidden}
+.gr .av img{width:100%;height:100%;object-fit:cover}
+.gr .gh b{display:flex;align-items:center;gap:6px;font-size:15px}
+.gr .gh small{display:block;font-size:12.5px;color:var(--muted)}
+.vf{width:16px;height:16px;flex:none}
+.stars{color:#f5a623;font-size:15px;letter-spacing:2px;margin-top:14px}
+.gr p{font-size:15px;color:#333;margin-top:8px;line-height:1.55}
+.gp{width:330px;flex:none;overflow:hidden;display:flex;flex-direction:column}
+.gp .gim{background:#0d0d0d;aspect-ratio:4/5}
+.gp .gim img{width:100%;height:100%;object-fit:cover}
+.gp .gb{padding:18px 20px 22px;display:flex;flex-direction:column;flex:1}
+.tg{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.tagc{font-size:11px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;padding:5px 10px;border-radius:99px}
+.t-res{color:#0a7bb4;background:rgba(2,132,197,.1)}
+.t-ren{color:#117a3a;background:rgba(34,195,93,.12)}
+.t-elo{color:#8a5b00;background:rgba(245,166,35,.16)}
+.tg small{font-size:12.5px;color:var(--muted)}
+.gp p{font-size:14.5px;color:#333;margin-top:12px;line-height:1.55}
+.gp .note{font-size:12.5px;color:var(--muted);margin-top:6px}
+
+/* ---------- 7. planos (escura) ---------- */
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch;margin-top:8px}
+.plan{position:relative;padding:30px 24px;display:flex;flex-direction:column;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.1);border-radius:20px;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+.plan.best{border:1.5px solid var(--blue-l);box-shadow:0 20px 50px -20px rgba(0,171,245,.45);background:linear-gradient(180deg,rgba(0,171,245,.12) 0%,rgba(255,255,255,.02) 60%)}
+.plan .flag{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--grad);color:#fff;font-size:12px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;padding:6px 14px;border-radius:99px;white-space:nowrap;box-shadow:var(--shadow-accent)}
+.plan .mini{font-size:12.5px;font-weight:600;color:var(--blue-l);letter-spacing:.6px;text-transform:uppercase}
+.plan h3{font-size:21px;font-weight:700;margin-top:10px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.plan .plogo{display:inline-flex;align-items:center;gap:6px}
+.plan .plogo svg{width:30px;height:30px}
+.plan .plogo svg.lg-meta{width:40px;height:22px}
+.plan .plogo.duo svg.lg-meta{width:36px;height:20px}
+.plan .plogo.duo svg.lg-gads{width:26px;height:24px}
+.plan .price{margin-top:18px;font-family:'Poppins',sans-serif;font-weight:700;font-size:44px;line-height:1.05;letter-spacing:-.02em;display:flex;align-items:flex-end;flex-wrap:wrap;gap:6px}
+.plan .price span.per{font-size:17px;font-weight:500;color:rgba(255,255,255,.7);padding-bottom:6px}
+.plan .oldw{display:block;width:100%;font-size:15px;font-weight:500;color:rgba(255,255,255,.6);margin-bottom:2px}
+.plan .oldw s{position:relative;font-family:'Inter',sans-serif;text-decoration:none}
+.plan .oldw s::after{content:"";position:absolute;left:-4px;right:-4px;top:50%;height:2px;background:#ff5a4e;transform:rotate(-8deg)}
+.plan .pay{font-size:14px;color:rgba(255,255,255,.8);margin-top:10px}
+.plan .pay b{color:#fff}
+.plan .promo{font-style:normal;font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#fff;background:var(--grad);box-shadow:0 6px 16px -8px rgba(0,171,245,.7);padding:4px 9px;border-radius:99px;margin-left:4px;align-self:center}
+.plan .inc{margin-top:20px;font-size:13.5px;font-weight:700;color:var(--blue-l);text-transform:uppercase;letter-spacing:.6px}
+.plan ul{margin-top:12px;display:grid;gap:10px}
+.plan li{display:flex;gap:10px;font-size:15px;color:rgba(255,255,255,.9);line-height:1.45}
+.plan li svg{width:18px;height:18px;color:var(--blue-l);flex:none;margin-top:2px}
+.plan li.bonus-li{font-size:13.5px;font-style:italic;color:rgba(255,255,255,.65);margin-top:4px}
+.plan li.bonus-li svg{color:rgba(255,255,255,.55)}
+.plan .verba{margin-top:auto;padding:14px;border-radius:12px;background:rgba(0,171,245,.08);border:1px solid rgba(0,171,245,.22);font-size:14px;color:rgba(255,255,255,.88)}
+.plan .verba b{color:#fff}
+.plan .btn{margin-top:auto}
+.plan .vagas{margin-top:14px;text-align:center;font-size:13.5px;font-weight:700;color:#ff5a4e}
+.plan .vagas i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#ff5a4e;margin-right:8px;box-shadow:0 0 8px #ff5a4e;vertical-align:middle}
+
+.cond{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px}
+.cond .glass{padding:22px}
+.cond .ico{width:42px;height:42px;border-radius:12px;background:var(--grad);display:grid;place-items:center;color:#fff;box-shadow:var(--shadow-accent)}
+.cond .ico svg{width:20px;height:20px}
+.cond h4{font-size:16px;font-weight:700;margin-top:14px;color:#fff}
+.cond p{font-size:14.5px;color:rgba(255,255,255,.75);margin-top:6px;line-height:1.55}
+
+/* ---------- 8. transparência (clara) ---------- */
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.pillar{padding:28px 24px}
+.pillar .ico{width:46px;height:46px;border-radius:12px;background:var(--grad);display:grid;place-items:center;color:#fff;box-shadow:var(--shadow-accent)}
+.pillar .ico svg{width:22px;height:22px}
+.pillar h3{font-size:18px;font-weight:700;margin-top:16px}
+.pillar p{font-size:15px;color:var(--muted);margin-top:8px}
+
+/* ---------- 9. dúvidas (escura) ---------- */
+.faq{max-width:860px;margin:0 auto;display:grid;gap:12px}
+.faq details{padding:18px 22px}
+.faq summary{cursor:pointer;list-style:none;font-family:'Poppins',sans-serif;font-weight:600;font-size:16.5px;display:flex;justify-content:space-between;gap:16px;align-items:center;color:#fff}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:22px;color:var(--blue-l);font-weight:600;flex:none}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin-top:12px;color:rgba(255,255,255,.75);font-size:15px;line-height:1.6}
+
+/* ---------- 10. fechamento (clara) ---------- */
+#contato{text-align:center}
+.close{max-width:820px;margin:0 auto;padding:56px 28px}
+.close h2{font-size:clamp(30px,4.4vw,46px);font-weight:700}
+.close .lead{margin-top:16px}
+.close .btn{margin-top:30px;font-size:17px;padding:17px 34px}
+.close .small{font-size:14px;color:var(--muted);margin-top:16px}
+.close .jh{margin:0 auto 22px;width:120px}
+.close .jh img{width:100%;height:auto;border-radius:14px}
+
+/* ---------- soluções (cards iguais ao site) ---------- */
+.kicker{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--blue-l);margin-bottom:12px}
+.kicker-mute{color:rgba(255,255,255,.6)}
+.sol-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
+.sol{position:relative;padding:24px;display:flex;flex-direction:column;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.1);border-radius:16px;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);transition:border-color .25s,transform .25s}
+.sol:hover{border-color:rgba(0,171,245,.45);transform:translateY(-3px)}
+.sol-best{border:1.5px solid var(--blue-l);background:linear-gradient(180deg,rgba(0,171,245,.12) 0%,rgba(255,255,255,.02) 60%)}
+.sol .flag{position:absolute;top:-12px;right:18px;background:var(--grad);color:#fff;font-size:11.5px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;padding:5px 12px;border-radius:99px;box-shadow:var(--shadow-accent)}
+.sol-top{display:flex;gap:14px;align-items:center}
+.sol-ico{width:46px;height:46px;flex:none;border-radius:12px;border:1px solid rgba(0,171,245,.35);background:rgba(0,171,245,.1);display:grid;place-items:center;color:var(--blue-l)}
+.sol-ico svg{width:22px;height:22px}
+.sol h3{font-size:18px;font-weight:700;line-height:1.25;color:#fff}
+.sol-desc{font-size:15px;color:rgba(255,255,255,.75);margin-top:14px;line-height:1.55}
+.sol ul{margin-top:18px;display:grid;gap:10px}
+.sol li{display:flex;gap:10px;font-size:15px;color:rgba(255,255,255,.9);line-height:1.45}
+.sol li svg{width:18px;height:18px;color:var(--blue-l);flex:none;margin-top:2px}
+.sol-foot{margin-top:auto;padding-top:22px}
+.sol-sub{font-size:13.5px;font-weight:700;color:var(--blue-l);text-transform:uppercase;letter-spacing:.6px;margin-top:18px}
+.sol .sol-sub + ul{margin-top:10px}
+.sol-grid .sol > ul{min-height:236px}
+.sol-grid .sol .pay{min-height:90px}
+.sol-grid .sol-top{min-height:56px}
+.sol-grid .sol-desc{min-height:70px}
+.sol-bonus{min-height:395px;padding:14px 16px;border-radius:12px;border:1px solid rgba(0,171,245,.3);background:rgba(0,171,245,.06);font-size:14px;color:rgba(255,255,255,.9);line-height:1.5}
+.sol-bonus .bonus-tit{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#fff;background:var(--grad);padding:5px 10px;border-radius:99px}
+.sol-bonus .bonus-tit svg{width:14px;height:14px}
+.sol-bonus p{margin-top:8px}
+.sol-bonus em{display:block;font-style:normal;color:var(--blue-l);font-weight:600;font-size:13px}
+.sol-bonus b{color:#fff}
+.bonus-blk{margin-top:12px}
+.bonus-blk > b{display:block;font-family:'Poppins',sans-serif;font-size:14px;color:#fff;font-weight:600}
+.val{list-style:none;margin-top:16px;padding-top:12px;border-top:1px solid rgba(255,255,255,.1);display:grid;gap:8px}
+.val li{display:flex;justify-content:space-between;gap:10px;font-size:14px;color:rgba(255,255,255,.8)}
+.val li b{color:#fff;font-family:'Poppins',sans-serif;font-weight:600}
+.val s{color:rgba(255,255,255,.5);text-decoration:line-through;text-decoration-color:rgba(255,255,255,.6);font-weight:500}
+.val li.tot{margin-top:4px;padding-top:8px;border-top:1px dashed rgba(0,171,245,.4);font-size:15px;color:#fff;font-weight:600}
+.val li.tot b{color:var(--blue-l);font-size:16px}
+.val-tit{margin-top:16px;font-size:13px;color:rgba(255,255,255,.7);font-weight:600}
+.val-tit + .val{margin-top:8px}
+.sol-price{margin-top:16px}
+.bonus-list{margin-top:8px;display:grid;gap:7px}
+.bonus-list li{display:flex;gap:8px;font-size:13.5px;color:rgba(255,255,255,.9);line-height:1.45}
+.bonus-list li svg{width:16px;height:16px;color:var(--blue-l);flex:none;margin-top:2px}
+.bonus-list em{display:inline;font-size:13px}
+.stack{min-height:98px;margin-top:14px;font-size:14px;color:rgba(255,255,255,.85);line-height:1.5;padding:12px 14px;border-radius:12px;background:rgba(255,255,255,.04);border:1px dashed rgba(0,171,245,.4)}
+.stack b{color:var(--blue-l);font-weight:700}
+.sol-price{display:flex;align-items:flex-end;flex-wrap:wrap;gap:4px 8px;margin-top:18px;font-family:'Poppins',sans-serif}
+.sol-price s{width:100%;font-family:'Inter',sans-serif;font-size:14px;color:rgba(255,255,255,.6);text-decoration:line-through;text-decoration-color:rgba(255,255,255,.5)}
+.sol-price b{font-size:40px;font-weight:700;line-height:1;letter-spacing:-.02em}
+.sol-price .per{font-size:16px;font-weight:500;color:rgba(255,255,255,.7);padding-bottom:4px}
+.promo{font-style:normal;font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#fff;background:var(--grad);box-shadow:0 6px 16px -8px rgba(0,171,245,.7);padding:4px 9px;border-radius:99px;margin-left:4px;align-self:center;font-family:'Inter',sans-serif}
+.sol .pay{font-size:14px;color:rgba(255,255,255,.8);margin-top:8px;min-height:46px}
+.sol .pay b{font-size:14px;color:#fff;font-family:'Inter',sans-serif;letter-spacing:0;font-weight:700}
+.sol .vagas{margin-top:10px;font-size:13.5px;font-weight:700;color:#ff5a4e}
+.sol .vagas i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#ff5a4e;margin-right:8px;box-shadow:0 0 8px #ff5a4e;vertical-align:middle}
+.sol .btn{margin-top:16px;width:100%}
+
+.ind-head{text-align:center;margin:64px 0 28px}
+.ind-head p{color:rgba(255,255,255,.7);margin-top:6px}
+.ind-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.ind{padding:24px}
+.ind-foot{margin-top:auto;padding-top:22px}
+.ind-price{display:flex;align-items:baseline;gap:6px;font-family:'Poppins',sans-serif;min-height:44px;margin-bottom:14px}
+.ind-price b{font-size:30px;font-weight:700;color:#fff}
+.ind-price .per{font-size:15px;color:rgba(255,255,255,.7)}
+.ind-price .pre{font-size:14px;color:rgba(255,255,255,.7);font-family:'Inter',sans-serif}
+.ind-price .pendente{font-size:14px;font-weight:600;color:#ffb347;background:rgba(255,179,71,.12);border:1px dashed rgba(255,179,71,.6);padding:6px 12px;border-radius:99px}
+.ind .btn{width:100%}
+.ind-list{margin-top:14px;display:grid;gap:8px}
+.ind-list li{display:flex;gap:10px;font-size:14px;color:rgba(255,255,255,.88);line-height:1.45}
+.ind-list li svg{width:16px;height:16px;color:var(--blue-l);flex:none;margin-top:2px}
+.tagl{display:inline-block;align-self:flex-start;font-size:11.5px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:#5fd38a;background:rgba(52,168,83,.14);border:1px solid rgba(52,168,83,.35);padding:5px 10px;border-radius:99px;margin-bottom:10px}
+.ind-note{font-size:12.5px;color:rgba(255,255,255,.6);margin-top:10px}
+.ind-price{flex-wrap:wrap;min-height:64px;align-content:flex-end;align-items:flex-end}
+.ind-price .pre{width:100%;font-size:13px}
+
+@media (max-width:980px){
+  .sol-grid,.ind-grid{grid-template-columns:1fr;max-width:520px;margin-left:auto;margin-right:auto}
+}
+
+/* ---------- bônus dos planos ---------- */
+.plan .bonus{margin-top:18px;padding:14px;border-radius:12px;background:linear-gradient(135deg,rgba(0,171,245,.18),rgba(0,90,143,.06));border:1px solid rgba(0,171,245,.35)}
+.plan .bonus-tit{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#fff;background:var(--grad);padding:4px 10px;border-radius:99px}
+.plan .bonus p{position:relative;padding-left:28px;font-size:14px;color:rgba(255,255,255,.9);margin-top:10px;line-height:1.45}
+.plan .bonus p svg{position:absolute;left:0;top:2px;width:18px;height:18px;color:var(--blue-l)}
+.plan .bonus em{display:block;font-style:normal;color:var(--blue-l);font-weight:600;margin-top:2px}
+
+/* ---------- condições da parceria ---------- */
+.cond{grid-template-columns:1fr 1fr}
+.cond-note{text-align:center;max-width:760px;margin:22px auto 0;font-size:14px;color:rgba(255,255,255,.7)}
+
+/* ---------- chamadas para fechamento ---------- */
+.cta-row{margin-top:44px;text-align:center}
+.cta-note{font-size:15px;color:rgba(255,255,255,.75);margin-top:14px;text-align:center}
+.light .cta-note{color:var(--muted)}
+
+/* ---------- rodapé ---------- */
+footer{background:#0d0d0d;color:rgba(255,255,255,.6);padding:34px 0;text-align:center;font-size:13.5px}
+footer img{height:46px;width:auto;margin:0 auto 12px}
+
+/* ---------- WhatsApp flutuante (igual ao site) ---------- */
+.wa-float{position:fixed;right:18px;bottom:18px;width:58px;height:58px;border-radius:50%;background:linear-gradient(135deg,#16a249,#22c35d);display:grid;place-items:center;color:#fff;box-shadow:0 12px 30px -8px rgba(22,162,73,.6);z-index:50;text-decoration:none}
+.wa-float svg{width:30px;height:30px}
+
+/* ---------- animação ao rolar ---------- */
+.rv{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.rv.on{opacity:1;transform:none}
+
+/* ---------- planos (cores dos logos) ---------- */
+.plan .plogo svg.lg-gads{width:30px;height:28px}
+
+/* ---------- celular e tablet ---------- */
+@media (max-width:980px){
+  .grid2{grid-template-columns:1fr;gap:28px}
+  .steps{grid-template-columns:1fr 1fr}
+  .plans{grid-template-columns:1fr;max-width:520px;margin-left:auto;margin-right:auto}
+  .cond{grid-template-columns:1fr 1fr}
+  .pillars{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  section{padding:56px 0}
+  #inicio{padding:56px 0 52px}
+  .stats{grid-template-columns:1fr;gap:12px;margin-top:40px}
+  .steps{grid-template-columns:1fr}
+  .cond{grid-template-columns:1fr}
+  .slide{width:280px}
+  .gr,.gp{width:280px}
+  .logo{width:170px}
+  .top span{display:none}
+  .btn{width:100%}
+  .plan .price{font-size:40px}
+  .close{padding:40px 20px}
+}
+
+/* ---------- formação (faixa escura) ---------- */
+.form{margin-bottom:96px}
+.form .head{text-align:center}
+.fr-list{display:flex;flex-direction:column;gap:28px;max-width:980px;margin:0 auto}
+.fr{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;padding:32px 36px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.1);border-radius:24px}
+.fr.inv{grid-template-columns:.85fr 1.15fr}
+.fr.inv .fp{order:-1}
+.fr .mm{display:block;font-size:12.5px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--blue-l)}
+.fr h3{margin-top:8px;font-family:'Poppins',sans-serif;font-size:clamp(24px,3vw,32px);font-weight:700}
+.fr p{margin-top:12px;color:rgba(255,255,255,.78);font-size:16.5px;line-height:1.6}
+.fp{width:100%;max-width:300px;aspect-ratio:1/1;justify-self:center;border-radius:20px;overflow:hidden;border:1px solid rgba(0,171,245,.3);box-shadow:0 0 40px -10px rgba(0,171,245,.35)}
+.fp img{width:100%;height:100%;object-fit:cover;object-position:center 25%}
+.net{display:flex;align-items:flex-start;gap:16px;max-width:980px;margin:28px auto 0;padding:24px 28px;background:rgba(0,171,245,.08);border:1px solid rgba(0,171,245,.3);border-radius:20px}
+.net-ico{flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:rgba(0,171,245,.18);color:var(--blue-l);font-size:12px}
+.net h3{font-family:'Poppins',sans-serif;font-size:18px;font-weight:600}
+.net p{margin-top:6px;color:rgba(255,255,255,.78);font-size:16px;line-height:1.6}
+@media (max-width:820px){
+  .fr,.fr.inv{grid-template-columns:1fr;gap:24px;padding:24px 20px}
+  .fr .fp,.fr.inv .fp{order:-1;max-width:280px}
+}
+
+/* ---------- infográfico do plano ---------- */
+.ig{padding-bottom:72px}
+.ig .head{text-align:center}
+.ig-eixo{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;margin:36px auto 18px;text-align:center}
+.ig-passo{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--grad);color:#fff;font-weight:700;font-size:14px}
+.ig-eixo b{font-family:'Poppins',sans-serif;font-size:18px;font-weight:600}
+.ig-eixo em{font-style:normal;color:var(--muted);font-size:15px}
+.ig-row{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1040px;margin:0 auto}
+.ig-card{padding:26px 24px;text-align:center;display:flex;flex-direction:column;align-items:center}
+.ig-card h3{margin-top:14px;font-family:'Poppins',sans-serif;font-size:19px;font-weight:600}
+.ig-card p{margin-top:10px;color:#333;font-size:15.5px;line-height:1.55}
+.ig-tag{display:inline-block;margin-top:10px;padding:5px 12px;border-radius:999px;background:rgba(0,171,245,.12);border:1px solid rgba(0,171,245,.3);color:var(--blue-d);font-size:12.5px;font-weight:700}
+.ig-logo{display:block;width:92px;height:92px;border-radius:50%;overflow:hidden;box-shadow:0 8px 24px -8px rgba(0,0,0,.45)}
+.ig-logo img{width:100%;height:100%;object-fit:cover;display:block}
+.ig-ico{display:block;width:64px;height:64px;margin:14px 0 0}
+.ig-ico svg{width:100%;height:100%;display:block}
+.ig-seta{display:flex;justify-content:center;margin:14px 0 0}
+.ig-seta svg{width:24px;height:40px;fill:none;stroke:var(--blue);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:4 5;animation:ig-fluxo 1.2s linear infinite}
+.ig-funil{max-width:1040px;margin:10px auto 0;height:70px}
+.ig-funil svg{width:100%;height:100%;display:block}
+.ig-funil path{fill:none;stroke:var(--blue);stroke-width:2.2;vector-effect:non-scaling-stroke;stroke-dasharray:5 6;animation:ig-fluxo 1.2s linear infinite}
+@keyframes ig-fluxo{to{stroke-dashoffset:-22}}
+.ig-wa{display:flex;align-items:center;gap:20px;max-width:640px;margin:0 auto;padding:22px 28px;border-radius:24px;background:#fff;border:2px solid #25d366;box-shadow:0 14px 36px -14px rgba(37,211,102,.55)}
+.ig-wa .ig-ico{margin:0;width:72px;height:72px;flex-shrink:0}
+.ig-wa h3{font-family:'Poppins',sans-serif;font-size:22px;font-weight:700}
+.ig-wa p{margin-top:6px;color:#333;font-size:15.5px;line-height:1.55}
+.ig-fecho{max-width:760px;margin:40px auto 0;text-align:center;color:#333;font-size:17px;line-height:1.6}
+.ig-fecho b{color:var(--ink)}
+.ig + .container{margin-top:24px;padding-top:56px;border-top:1px solid rgba(0,171,245,.25)}
+@media (max-width:860px){
+  .ig-row{grid-template-columns:1fr;max-width:460px}
+  .ig-funil{display:none}
+  .ig-wa{flex-direction:column;text-align:center;margin-top:18px}
+}
+
+/* ---------- planos por fase ---------- */
+.sol-grid{align-items:start}
+.nivel{display:inline-block;align-self:flex-start;margin-bottom:12px;padding:5px 12px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.5px;background:rgba(0,171,245,.14);border:1px solid rgba(0,171,245,.4);color:var(--blue-l)}
+.sol-para{margin-top:10px;font-size:14.5px;color:rgba(255,255,255,.7)}
+.sol-para b{color:#fff}
+.fases{display:flex;align-items:stretch;justify-content:center;gap:10px;flex-wrap:wrap;margin:0 auto 12px;max-width:980px}
+.fase{display:flex;align-items:center;gap:12px;padding:14px 18px;border-radius:16px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);flex:1 1 240px}
+.fase-n{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;flex-shrink:0;border-radius:50%;background:var(--grad);font-weight:700}
+.fase b{display:block;font-family:'Poppins',sans-serif;font-size:16px}
+.fase small{display:block;margin-top:2px;color:rgba(255,255,255,.65);font-size:13.5px}
+.fases i{align-self:center;font-style:normal;color:var(--blue-l);font-size:22px}
+.fases-nota{text-align:center;color:rgba(255,255,255,.72);font-size:15px;margin-bottom:28px}
+.resumo{max-width:980px;margin:0 auto 32px;padding:26px 28px}
+.rv-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:6px}
+.rv-col h4{margin-bottom:10px;font-family:'Poppins',sans-serif;font-size:16px;color:var(--blue-l)}
+.rv-linha{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 0;border-top:1px solid rgba(255,255,255,.1)}
+.rv-linha b{display:block;font-size:15px;font-weight:600}
+.rv-linha small{display:block;margin-top:2px;color:rgba(255,255,255,.6);font-size:13px}
+.rv-linha span{white-space:nowrap;font-family:'Poppins',sans-serif;font-weight:700;font-size:17px}
+@media (max-width:860px){.rv-grid{grid-template-columns:1fr}.fases i{display:none}}
+
+/* ===== Níveis em linhas horizontais, uma abaixo da outra (evolução) ===== */
+.sol-grid{
+  grid-template-columns:1fr !important;
+  gap:0 !important;
+  max-width:980px;
+  margin:0 auto;
+}
+.sol-grid .sol{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  column-gap:40px;
+  align-items:start;
+  align-content:start;
+  padding:32px 34px;
+  border-radius:24px;
+}
+.sol-grid .sol-foot{
+  grid-column:2;
+  grid-row:1 / span 6;
+  margin-top:0;
+  padding-left:34px;
+  border-left:1px solid rgba(255,255,255,.12);
+}
+.seta-evolucao{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:2px;
+  margin:14px 0;
+  color:var(--blue-l);
+  font-size:13px;
+  font-weight:700;
+  letter-spacing:2px;
+  text-transform:uppercase;
+}
+.seta-evolucao::before{content:"";width:2px;height:28px;background:linear-gradient(var(--blue-l),transparent);}
+.seta-evolucao::after{content:"▼";font-size:14px;margin-top:-2px;}
+/* Os serviços individuais continuam lado a lado */
+.ind-grid{grid-template-columns:repeat(3,1fr) !important;max-width:1100px;margin:0 auto;}
+@media (max-width:860px){
+  .sol-grid .sol{grid-template-columns:1fr;padding:26px 22px;}
+  .sol-grid .sol-foot{grid-column:1;grid-row:auto;padding-left:0;border-left:0;border-top:1px solid rgba(255,255,255,.12);padding-top:20px;margin-top:18px;}
+  .ind-grid{grid-template-columns:1fr !important;}
+}
+
+
+.sol-grid .sol > :not(.sol-foot){margin-top:0 !important;margin-bottom:12px !important;}
+.sol-grid .sol > .sol-top{margin-bottom:12px;}
+.sol-grid .sol > ul{margin-bottom:0;}
+.sol-grid .sol .sol-sub{margin-top:18px;margin-bottom:8px;}
+
+/* ---------- transparência com ilustrações ---------- */
+.ilus-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;max-width:1180px;margin:0 auto}
+.ilus{padding:18px 18px 22px;display:flex;flex-direction:column}
+.ilus-img{border-radius:14px;overflow:hidden;margin-bottom:16px}
+.ilus-img svg{display:block;width:100%;height:auto}
+.ilus h3{font-family:'Poppins',sans-serif;font-size:18px;font-weight:700}
+.ilus p{margin-top:8px;color:var(--muted);font-size:15px;line-height:1.55}
+@media (max-width:1000px){.ilus-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.ilus-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="container">
+    <img src="img/jh-company.png" alt="JH Company">
+    <span>Proposta de parceria</span>
+  </div>
+</header>
+
+<!-- 1 · CAPA (escura) -->
+<section id="inicio" class="dark">
+  <div class="container">
+    <span class="chip rv"><i></i>Proposta de parceria · Jeúde Henrique</span>
+    <h1 class="rv">Parceria de<span class="hl">Marketing Digital</span></h1>
+    <p class="sub rv">Focada em negócios locais</p>
+    <p class="desc rv">Estruturo anúncios que vendem, posiciono a sua empresa na internet e acompanho cada etapa para gerar resultado.</p>
+    <div class="stats rv">
+      <div class="stat glass"><b>+7</b><span>Anos de experiência profissional</span></div>
+      <div class="stat glass"><b>+23</b><span>Empresas atendidas</span></div>
+      <div class="stat glass"><b>+500.000</b><span>Pessoas impactadas com anúncios</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 2 · QUEM SOMOS (clara) -->
+<section id="quem" class="light quem">
+  <div class="container">
+    <div class="grid2">
+      <div class="pic rv" style="aspect-ratio:1/1.05">
+        <img src="img/jeude-quem-sou.webp" alt="Jeúde Henrique, gestor de tráfego pago especialista em negócios locais">
+      </div>
+      <div class="rv">
+        <h2>Quem sou</h2>
+        <p class="who">Jeúde Henrique<small>Gestor de tráfego pago · Negócios locais</small></p>
+        <p class="t">Me chamo Jeúde Henrique, sou gestor de tráfego pago especialista em negócios locais e trabalho com marketing digital há mais de 7 anos.</p>
+        <p class="t">Meu objetivo é ajudar negócios a se posicionar melhor na internet e vender. Estruturo campanhas que vendem no <b>Meta Ads</b>, no <b>Google Ads</b> e no <b>Google Meu Negócio</b>, e posiciono a sua empresa para ser a escolha certa.</p>
+        <p class="t">Anunciar, qualquer um anuncia. A diferença está na estratégia: público certo, oferta clara, acompanhamento diário e decisões baseadas em dados.</p>
+        <div class="bar"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 · O QUE VAMOS FAZER (escura) -->
+<section id="caminho" class="dark">
+  <div class="container"><div class="form" id="formacao"><div class="head rv"><span class="kicker">Formação</span><h2 class="h2">Um método construído com <span class="hl">quem é referência</span></h2><p class="lead">Todo o trabalho que eu uso hoje parte do que aprendi e aplico com alguns dos melhores gestores de tráfego do Brasil.</p></div><div class="fr-list"><article class="fr rv"><div class="ft"><span class="mm">Método Subido de Tráfego</span><h3>Pedro Sobral</h3><p>Um dos maiores educadores e formadores de gestores de tráfego do Brasil, referência em tráfego pago para negócios locais.</p><p>A estrutura que eu aplico nos meus clientes parte do Método Subido de Tráfego.</p></div><div class="fp"><img src="img/mentores/pedro-sobral.jpg" alt="Pedro Sobral" loading="lazy"></div></article><article class="fr inv rv"><div class="ft"><span class="mm">Método Expert Ads</span><h3>Filipe Detrey</h3><p>Referência em Meta Ads, com mais de 12 anos no mercado digital e mais de R$ 100 milhões gerenciados em anúncios.</p><p>Tenho base nos ensinamentos dele para estruturar campanhas no Meta Ads.</p></div><div class="fp"><img src="img/mentores/filipe-detrey.webp" alt="Filipe Detrey" loading="lazy"></div></article><article class="fr rv"><div class="ft"><span class="mm">Método Navegantes</span><h3>Matheus Palma</h3><p>Gestor com foco em negócios locais, que já desenvolveu projetos ao lado do Pedro Sobral.</p><p>Faço parte do grupo de networking dele, onde trocamos informações ao longo do dia.</p></div><div class="fp"><img src="img/mentores/matheus-palma.jpg" alt="Matheus Palma" loading="lazy"></div></article></div><div class="net rv"><span class="net-ico" aria-hidden="true">●</span><div><h3>Grupos de networking</h3><p>Faço parte de grupos de networking, como o do Método Navegantes e o do Expert Ads, entre outros. Acompanho todos os dias o que está acontecendo no marketing digital e sei o que está funcionando agora.</p></div></div></div>
+    
+  </div>
+</section>
+
+<!-- 4 · EMPRESAS QUE CONFIARAM (clara) -->
+<section id="clientes" class="light">
+<div class="container ig" id="plano">
+<div class="head rv"><span class="kicker">Meu plano</span><h2 class="h2">Posicionar o seu negócio <span class="hl">onde os clientes estão</span></h2><p class="lead">Coloco o seu negócio nas principais redes, as que realmente têm poder de trazer cliente e lead, e levo todos para o seu WhatsApp, onde o fechamento acontece.</p></div>
+<div class="ig-eixo rv"><span class="ig-passo">1</span><b>Atrair</b><em>anúncios que trazem clientes</em></div>
+<div class="ig-row">
+<div class="ig-card lcard rv"><span class="ig-logo"><img src="img/logos/meta-ads.png" alt="Meta Ads" loading="lazy"></span><h3>Meta Ads</h3><span class="ig-tag">Lead com interesse</span><p>Atrai quem tem interesse no serviço. Ainda não é a pessoa com urgência, mas é o caminho mais acessível para ter resultado.</p></div>
+<div class="ig-card lcard rv"><span class="ig-logo"><img src="img/logos/google-ads.png" alt="Google Ads" loading="lazy"></span><h3>Google Ads</h3><span class="ig-tag">Lead qualificado</span><p>Chega quem já quer resolver o problema agora. Exige um site e um investimento um pouco maior.</p></div>
+<div class="ig-card lcard rv"><span class="ig-logo"><img src="img/logos/google-meu-negocio.png" alt="Google Meu Negócio" loading="lazy"></span><h3>Google Meu Negócio</h3><span class="ig-tag">Presença local</span><p>Coloca a sua empresa no Google e no Maps, principalmente se você tem um negócio físico. É mais um meio de trazer clientes.</p></div>
+</div>
+<div class="ig-seta" aria-hidden="true"><svg viewBox="0 0 24 40"><path d="M12 0v30" /><path d="m5 24 7 9 7-9"/></svg></div>
+<div class="ig-eixo rv"><span class="ig-passo">2</span><b>Passar confiança</b><em>quem chega quer saber se a empresa é séria</em></div>
+<div class="ig-row">
+<div class="ig-card lcard rv"><span class="ig-ico"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="gIg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#feda75"/><stop offset=".35" stop-color="#fa7e1e"/><stop offset=".6" stop-color="#d62976"/><stop offset=".85" stop-color="#962fbf"/><stop offset="1" stop-color="#4f5bd5"/></linearGradient></defs><rect width="48" height="48" rx="12" fill="url(#gIg)"/><rect x="11" y="11" width="26" height="26" rx="8" fill="none" stroke="#fff" stroke-width="3"/><circle cx="24" cy="24" r="6.2" fill="none" stroke="#fff" stroke-width="3"/><circle cx="32" cy="16" r="1.9" fill="#fff"/></svg></span><h3>Instagram</h3><p>Conteúdos que mostram como a empresa trabalha e passam credibilidade, para as pessoas quererem entrar em contato.</p></div>
+<div class="ig-card lcard rv"><span class="ig-ico"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#1877f2"/><path fill="#fff" d="M26.6 38V26.2h3.9l.6-4.6h-4.5v-2.9c0-1.3.4-2.2 2.3-2.2h2.4V12.4c-.4-.1-1.8-.2-3.5-.2-3.5 0-5.8 2.1-5.8 6v3.4h-3.9v4.6h3.9V38z"/></svg></span><h3>Página no Facebook</h3><p>A página mostra que existe uma empresa séria por trás, com o mesmo posicionamento do Instagram.</p></div>
+<div class="ig-card lcard rv"><span class="ig-ico"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#0284c5"/><rect x="9" y="12" width="30" height="24" rx="3" fill="none" stroke="#fff" stroke-width="2.6"/><path d="M9 19h30" stroke="#fff" stroke-width="2.6"/><circle cx="13.5" cy="15.5" r="1.1" fill="#fff"/><circle cx="17.5" cy="15.5" r="1.1" fill="#fff"/><path d="M15 27h10M15 31h18" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg></span><h3>Site</h3><p>Fortalece a estrutura: uma empresa séria hoje tem site. Apresenta os serviços e passa ainda mais confiança.</p></div>
+</div>
+<div class="ig-funil" aria-hidden="true"><svg viewBox="0 0 300 70" preserveAspectRatio="none"><path d="M50 0 C50 38 150 30 150 70"/><path d="M150 0 L150 70"/><path d="M250 0 C250 38 150 30 150 70"/></svg></div>
+<div class="ig-eixo rv"><span class="ig-passo">3</span><b>Converter</b><em>onde o fechamento acontece</em></div>
+<div class="ig-wa rv"><span class="ig-ico ig-ico-wa"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#25d366"/><g transform="translate(9.6 9.6) scale(1.2)"><path fill="#fff" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.28-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.48-8.41Z"/></g></svg></span><div><h3>WhatsApp</h3><p>Todos os pontos de cima levam para cá: é o meio de conversão, onde o cliente chama e o fechamento acontece.</p></div></div>
+<p class="ig-fecho rv">Quando os anúncios rodam, as pessoas vêm conhecer a sua empresa: como ela trabalha, a credibilidade que passa e se é um negócio sério. As redes sociais e o site respondem isso. <b>Por isso o meu plano não é só estruturar anúncios, é fazer tudo funcionar junto.</b></p>
+</div>
+
+  <div class="container">
+    <div class="head rv">
+      <h2 class="h2">Empresas que <span class="hl">já confiaram</span> no meu trabalho</h2>
+      <p class="lead">Negócios de diferentes segmentos que confiaram em mim para fortalecer a presença digital.</p>
+    </div>
+  </div>
+  <div class="lmq rv">
+    <div class="logos">
+      <div class="logo"><div class="c"><img src="img/clientes-recorte/wall.png" alt="Wall Refrigeração"></div><span>WALL REFRIGERAÇÃO</span></div>
+      <div class="logo"><div class="c"><img src="img/clientes-recorte/climatech.png" alt="Climatech"></div><span>CLIMATECH</span></div>
+      <div class="logo"><div class="c"><img src="img/clientes-recorte/drlimpaja.png" alt="Dr Limpa Já"></div><span>DR LIMPA JÁ</span></div>
+      <div class="logo"><div class="c"><img src="img/clientes-recorte/vltech.png" alt="VL Tech"></div><span>VL TECH</span></div>
+      <div class="logo"><div class="c"><img src="img/clientes-recorte/jfconstrutora.png" alt="JF Construtora"></div><span>JF CONSTRUTORA</span></div>
+      <div class="logo"><div class="c"><img src="img/clientes-recorte/eletrogelo.png" alt="Eletrogelo"></div><span>ELETROGELO</span></div>
+      <div class="logo"><div class="c"><img src="img/clientes-recorte/clinicagb.png" alt="Clínica G &amp; B"></div><span>CLÍNICA G &amp; B</span></div>
+      <div class="logo"><div class="c"><img src="img/clientes-recorte/bwripados.png" alt="BW Ripados"></div><span>BW RIPADOS</span></div>
+      <div class="logo"><div class="c"><img src="img/clientes-recorte/jm2.png" alt="JM2 Piso Laminado"></div><span>JM2 - PISO LAMINADO</span></div>
+      <div class="logo"><div class="c"><img src="img/clientes-recorte/limpezaajato.png" alt="Limpeza a Jato"></div><span>LIMPEZA A JATO</span></div>
+    </div>
+  </div>
+  <p class="cta-note rv" style="margin-top:28px">Sua empresa pode ser a próxima a crescer com estratégia.</p>
+</section>
+
+<!-- 5 · RESULTADOS (escura) -->
+<section id="resultados" class="dark">
+  <div class="container">
+    <div class="head rv">
+      <h2 class="h2">Resultados <span class="hl">reais</span></h2>
+      <p class="lead">Campanhas que eu gerenciei. Cada negócio tem o seu cenário, e os resultados variam conforme o segmento, a região e o investimento.</p>
+    </div>
+    <div class="carousel rv" role="region" aria-label="Resultados de clientes">
+      <div class="track">
+        <article class="slide glass"><span class="tag">Refrigeração</span><h3>Refrigeração</h3><div class="shot"><img src="img/resultados/refrigeracao.webp" alt="Resultado de tráfego pago – Refrigeração" loading="lazy"></div><p>Conserto de Máquina de Lavar, Geladeiras e Freezers — conversas geradas a partir de R$ 2,76 cada.</p></article>
+        <article class="slide glass"><span class="tag">Higienização de Sofás</span><h3>Higienização de Sofás</h3><div class="shot"><img src="img/resultados/higienizacao-sofas.webp" alt="Resultado de tráfego pago – Higienização de Sofás" loading="lazy"></div><p>Campanhas otimizadas com conversas geradas a partir de R$ 1,93 cada — alto volume de leads qualificados.</p></article>
+        <article class="slide glass"><span class="tag">Climatização e Refrigeração · RJ</span><h3>Google Ads · RJ</h3><div class="shot"><img src="img/resultados/google-ads-climatizacao-rj.webp" alt="Resultado de tráfego pago – Climatização e Refrigeração · RJ" loading="lazy"></div><p>Jul/2024 a jun/2025: 2,01 mil cliques, 480 conversões e CTR de 4,79%. Menos de R$ 8 por conversão.</p></article>
+        <article class="slide glass"><span class="tag">Climatização</span><h3>Climatização</h3><div class="shot"><img src="img/resultados/climatizacao.webp" alt="Resultado de tráfego pago – Climatização" loading="lazy"></div><p>Instalação e manutenção de ar-condicionado — 310 conversas geradas com investimento total de R$ 1.467,11.</p></article>
+        <article class="slide glass"><span class="tag">Higienização de Sofás · SP</span><h3>Higienização de Sofás · SP</h3><div class="shot"><img src="img/resultados/conta-higienizacao-sp.webp" alt="Resultado de tráfego pago – Higienização de Sofás · SP" loading="lazy"></div><p>Mais de R$ 104 mil investidos em tráfego pago para uma empresa de higienização de sofás em SP.</p></article>
+        <article class="slide glass"><span class="tag">Clínica de Estética · RJ</span><h3>Clínica de Estética · RJ</h3><div class="shot"><img src="img/resultados/estetica-rj.webp" alt="Resultado de tráfego pago – Clínica de Estética · RJ" loading="lazy"></div><p>477 leads no WhatsApp com R$ 3.318,34 investidos — média de R$ 6,96 por lead.</p></article>
+        <article class="slide glass"><span class="tag">Google Ads</span><h3>Google Ads</h3><div class="shot"><img src="img/resultados/google-ads-2022-2025.webp" alt="Resultado de tráfego pago – Google Ads" loading="lazy"></div><p>Fev/2022 a jun/2025: 6,46 mil cliques com CPC médio de R$ 1,50 e 941 conversões, com R$ 9,67 mil investidos.</p></article>
+        <article class="slide glass"><span class="tag">Climatização · Fortaleza</span><h3>Climatização · Fortaleza</h3><div class="shot"><img src="img/resultados/climatizacao-fortaleza.webp" alt="Resultado de tráfego pago – Climatização · Fortaleza" loading="lazy"></div><p>Conversas no WhatsApp com custo por lead abaixo da média: entre R$ 3,30 e R$ 5,53 por conversa.</p></article>
+        <article class="slide glass"><span class="tag">Painéis Ripados</span><h3>Painéis Ripados</h3><div class="shot"><img src="img/resultados/paineis-ripados.webp" alt="Resultado de tráfego pago – Painéis Ripados" loading="lazy"></div><p>99 conversas geradas com investimento de R$ 395,33 — custo médio de R$ 3,99 por conversa.</p></article>
+        <article class="slide glass"><span class="tag">Google Ads</span><h3>Google Ads · Custo por conversão</h3><div class="shot"><img src="img/resultados/google-ads-custo-conversao.webp" alt="Resultado de tráfego pago – Google Ads" loading="lazy"></div><p>227 conversões a R$ 8,75 cada, com 2,47 mil cliques e R$ 1,99 mil investidos.</p></article>
+        <article class="slide glass"><span class="tag">Meta Ads</span><h3>Meta Ads</h3><div class="shot"><img src="img/resultados/meta-ads-conversas.webp" alt="Resultado de tráfego pago – Meta Ads" loading="lazy"></div><p>479 conversas no WhatsApp com R$ 1.763,99 investidos — média de R$ 3,68 por conversa.</p></article>
+      </div>
+    </div>
+    <p class="resnote">Arraste para o lado ou deixe rolar sozinho.</p>
+  </div>
+</section>
+
+<!-- 6 · FEEDBACKS (clara) -->
+<section id="feedbacks" class="light fbwrap">
+  <div class="container">
+    <div class="head rv">
+      <h2 class="h2">O que meus <span class="hl">clientes dizem</span></h2>
+      <p class="lead">Avaliações publicadas no Google e no WhatsApp por clientes que confiaram na minha gestão de tráfego pago.</p>
+    </div>
+  </div>
+  <div class="carousel rv">
+    <div class="track" data-s="5">
+      <article class="gr lcard"><div class="gh"><span class="av"><img src="img/feedbacks/av-jn7.webp" alt="JN7 FPS"></span><div><b>JN7 FPS<svg class="vf" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2f80ed"/><path d="m7 12.5 3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></b><small>Postado no Google</small></div></div><div class="stars">★★★★★</div><p>o melhor da regiao sem mais mais!</p></article>
+      <article class="gr lcard"><div class="gh"><span class="av">JV</span><div><b>Jandson Vitorino<svg class="vf" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2f80ed"/><path d="m7 12.5 3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></b><small>Postado no Google</small></div></div><div class="stars">★★★★★</div><p>Super recomendo, o melhor que já trabalhei em toda minha carreira nesse mundo de vendas.</p></article>
+      <article class="gr lcard"><div class="gh"><span class="av"><img src="img/feedbacks/av-traders.webp" alt="Traders Class"></span><div><b>Traders Class<svg class="vf" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2f80ed"/><path d="m7 12.5 3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></b><small>Postado no Google</small></div></div><div class="stars">★★★★★</div><p>Ótima experiência. Equipe competente, organizada e com foco em resultado real. Ajustaram as campanhas rápido e melhoraram a qualidade dos leads.</p></article>
+      <article class="gr lcard"><div class="gh"><span class="av">DL</span><div><b>Deivid Luiz<svg class="vf" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2f80ed"/><path d="m7 12.5 3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></b><small>Postado no Google</small></div></div><div class="stars">★★★★★</div><p>Excelente experiência com a gestão de tráfego!</p></article>
+      <article class="gr lcard"><div class="gh"><span class="av">JO</span><div><b>Jardilene de Oliveira<svg class="vf" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2f80ed"/><path d="m7 12.5 3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></b><small>Postado no Google</small></div></div><div class="stars">★★★★★</div><p>Atendimento e suporte de qualidade! Surpreende as expectativas...</p></article>
+      <article class="gr lcard"><div class="gh"><span class="av">RV</span><div><b>Renylson Victor<svg class="vf" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2f80ed"/><path d="m7 12.5 3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></b><small>Postado no Google</small></div></div><div class="stars">★★★★★</div><p>Muito bom.</p></article>
+      <article class="gr lcard"><div class="gh"><span class="av"><img src="img/feedbacks/av-bruno.webp" alt="Bruno Washington"></span><div><b>Bruno Washington<svg class="vf" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2f80ed"/><path d="m7 12.5 3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></b><small>Postado no Google</small></div></div><div class="stars">★★★★★</div><p>Recomendo demais a gestão de tráfego!</p></article>
+    </div>
+  </div>
+  <div class="carousel rv">
+    <div class="track" data-s="6">
+      <article class="gp lcard"><div class="gim"><img src="img/feedbacks/faturamento-prova.jpg" alt="Print de cliente: mês passado faturou em torno de R$ 20 mil com o plano Meta Ads" loading="lazy"></div><div class="gb"><div class="tg"><span class="tagc t-res">Resultado expressivo</span><small>Plano Meta Ads · R$ 497/mês</small></div><p>Um cliente contratou o plano de R$ 497 e faturou em torno de R$ 20 mil no mês anterior, com o meu acompanhamento.</p><p class="note">Resultados variam de empresa para empresa.</p></div></article>
+      <article class="gp lcard"><div class="gim"><img src="img/feedbacks/resultado-climatizacao.webp" alt="Conversa com cliente: 37 leads no Meta em uma semana, a R$ 2,98 por lead." loading="lazy"></div><div class="gb"><div class="tg"><span class="tagc t-res">Resultado</span><small>Climatização</small></div><p>Gerei 37 leads no Meta Ads em uma semana, a R$ 2,98 por lead, para um cliente de climatização.</p></div></article>
+      <article class="gp lcard"><div class="gim"><img src="img/feedbacks/plano-anual.webp" alt="Conversa com cliente: plano de 1 ano com Meta Ads, Google Ads e site." loading="lazy"></div><div class="gb"><div class="tg"><span class="tagc t-ren">Renovação</span><small>Plano anual</small></div><p>Depois dos primeiros resultados, o cliente decidiu fechar o plano anual com Meta Ads, Google Ads e site.</p></div></article>
+      <article class="gp lcard"><div class="gim"><img src="img/feedbacks/renova-sofa.webp" alt="Conversa com cliente: 3 serviços fechados na semana (R$ 350, R$ 150 e R$ 100)." loading="lazy"></div><div class="gb"><div class="tg"><span class="tagc t-res">Resultado</span><small>Renova Sofá · Higienização de sofás</small></div><p>Na semana de início das campanhas, o cliente teve 3 fechamentos.</p></div></article>
+      <article class="gp lcard"><div class="gim"><img src="img/feedbacks/renovacao-contrato.webp" alt="Conversa com cliente: renovou o contrato de marketing para fechar o ano comigo." loading="lazy"></div><div class="gb"><div class="tg"><span class="tagc t-ren">Renovação</span><small>Contrato de marketing</small></div><p>O cliente gostou do trabalho e renovou o contrato para fechar o ano comigo.</p></div></article>
+      <article class="gp lcard"><div class="gim"><img src="img/feedbacks/bw-ripados.webp" alt="Conversa com cliente: 4 clientes fechados desde o início das campanhas." loading="lazy"></div><div class="gb"><div class="tg"><span class="tagc t-res">Resultado</span><small>BW Ripados · Painéis ripados</small></div><p>Com o tempo de trabalho, ajudei o cliente a fechar 4 novas vendas.</p></div></article>
+      <article class="gp lcard"><div class="gim"><img src="img/feedbacks/site-climatizacao.webp" alt="Conversa com cliente: Cliente aprovou o novo site: “O site ficou excelente”." loading="lazy"></div><div class="gb"><div class="tg"><span class="tagc t-elo">Elogio</span><small>Climatização · Site</small></div><p>O cliente aprovou o novo site: “O site ficou excelente”.</p></div></article>
+      <article class="gp lcard"><div class="gim"><img src="img/feedbacks/clima-tech-clientes.webp" alt="Conversa com cliente: 6 clientes atendidos em uma semana." loading="lazy"></div><div class="gb"><div class="tg"><span class="tagc t-res">Resultado</span><small>Clima Tech · Climatização</small></div><p>Em uma semana, ajudei a Clima Tech a atender 6 clientes, entre limpezas e instalações.</p></div></article>
+      <article class="gp lcard"><div class="gim"><img src="img/feedbacks/renovacao-refrigeracao.webp" alt="Conversa com cliente: renovou os anúncios ao fim de 3 meses." loading="lazy"></div><div class="gb"><div class="tg"><span class="tagc t-ren">Renovação</span><small>Refrigeração</small></div><p>Após os 3 meses de contrato, o cliente de refrigeração renovou os anúncios comigo.</p></div></article>
+      <article class="gp lcard"><div class="gim"><img src="img/feedbacks/climatech-video.webp" alt="Conversa com cliente: o vídeo que eu produzi gerou os fechamentos." loading="lazy"></div><div class="gb"><div class="tg"><span class="tagc t-res">Resultado</span><small>Clima Tech · Climatização</small></div><p>O vídeo que eu produzi para a Clima Tech foi o que gerou os fechamentos da campanha.</p></div></article>
+      <article class="gp lcard"><div class="gim"><img src="img/feedbacks/higienizacao.webp" alt="Conversa com cliente: leads de um dia geraram um fechamento de R$ 300." loading="lazy"></div><div class="gb"><div class="tg"><span class="tagc t-res">Resultado</span><small>Climatização · Higienização</small></div><p>Em um único dia, os leads que eu gerei resultaram em um fechamento de higienização de R$ 300.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- 7 · PLANOS (escura) -->
+<section id="planos" class="dark">
+  <div class="container">
+    <div class="head rv">
+      <h2 class="h2">Qual é o seu <span class="hl">ponto de partida?</span></h2>
+      <p class="lead">Você pode começar no Nível 1 e evoluir para o Nível 2, ou entrar direto no Nível 2. O objetivo é chegar ao Nível 3, com Meta Ads, Google Ads e Google Meu Negócio funcionando juntos, no seu ritmo.</p>
+    </div>
+
+    <div class="fases rv"><div class="fase"><span class="fase-n">1</span><div><b>Começar</b><small>Meta Ads + social media</small></div></div><i aria-hidden="true">→</i><div class="fase"><span class="fase-n">2</span><div><b>Evoluir</b><small>Google Ads, Meu Negócio e site</small></div></div><i aria-hidden="true">→</i><div class="fase"><span class="fase-n">3</span><div><b>Escalar</b><small>Tudo funcionando + CRM e IA</small></div></div></div><p class="fases-nota rv">Veja em qual nível as suas condições estão hoje. Já anuncia no Meta Ads? Dá para começar direto no Nível 2 ou 3.</p><div class="sol-grid"><article class="sol glass rv">
+<span class="nivel n1">Nível 1 · Começar</span>
+<div class="sol-top"><div class="sol-ico"><svg data-i="megaphone"></svg></div><h3>Meta Ads + Social Media</h3></div>
+<p class="sol-desc">Anúncios no Facebook e no Instagram que trazem clientes para o seu WhatsApp.</p><p class="sol-para"><b>Para quem:</b> está começando ou quer crescer aos poucos.</p>
+<p class="sol-sub">Gestão de anúncios</p>
+<ul><li><svg data-i="check"></svg><span>Criação dos anúncios, pensados para trazer clientes</span></li><li><svg data-i="check"></svg><span>Acompanhamento diário, usando os dados para melhorar os anúncios</span></li><li><svg data-i="check"></svg><span>Otimização constante, sempre que necessário</span></li><li><svg data-i="check"></svg><span>Relatórios semanais com os resultados</span></li><li><svg data-i="check"></svg><span>Suporte para dúvidas e informações importantes</span></li></ul>
+<div class="sol-foot"><div class="sol-bonus"><span class="bonus-tit"><svg data-i="gift"></svg>Bônus incluso</span><div class="bonus-blk"><b>Social media</b><ul class="bonus-list"><li><svg data-i="check"></svg><span>Organização do perfil no Instagram e no Facebook</span></li><li><svg data-i="check"></svg><span>Postagens semanais</span></li><li><svg data-i="check"></svg><span>Edição de fotos e vídeos dos seus serviços</span></li></ul></div></div>
+<div class="sol-price"><b>R$ 497</b><span class="per">/mês</span><em class="promo">Promoção</em></div>
+<p class="val-tit">Se contratasse separado, sairia:</p><ul class="val"><li><span>Gestão de anúncios</span><b><s>R$ 667</s></b></li><li><span>Social media</span><b><s>R$ 297</s></b></li><li class="tot"><span>Tudo isso por</span><b>R$ 497/mês</b></li></ul>
+<p class="pay">Você paga o valor mensal. Se preferir, pode dividir em <b>2x de R$ 248,50</b> ao mês</p>
+<p class="vagas"><i></i>2 vagas disponíveis</p>
+<a class="btn wa" href="#" target="_blank" rel="noopener" data-msg="Olá, tudo bem? Estive olhando a proposta comercial e quero fechar o Nível 1 (Meta Ads + Social Media) de R$ 497/mês."><svg data-i="wa"></svg>Quero este plano</a></div>
+</article>
+<div class="seta-evolucao" aria-hidden="true">evolução</div>
+<article class="sol glass rv">
+<span class="nivel n2">Nível 2 · Evoluir</span>
+<div class="sol-top"><div class="sol-ico"><svg data-i="search"></svg></div><h3>Meta Ads + Google Ads + Meu Negócio</h3></div>
+<p class="sol-desc">Evolui para o Google, com um site que sustenta a estrutura, mantendo o Meta Ads e o social media.</p><p class="sol-para"><b>Para quem:</b> já anuncia no Meta Ads e quer evoluir para leads mais qualificados.</p>
+<p class="sol-sub">Gestão de anúncios</p>
+<ul><li><svg data-i="check"></svg><span>Criação dos anúncios no Meta Ads e no Google Ads</span></li><li><svg data-i="check"></svg><span>Acompanhamento diário das duas plataformas</span></li><li><svg data-i="check"></svg><span>Otimização constante, sempre que necessário</span></li><li><svg data-i="check"></svg><span>Relatórios semanais com os resultados</span></li><li><svg data-i="check"></svg><span>Suporte para dúvidas e informações importantes</span></li></ul>
+<div class="sol-foot"><div class="sol-bonus"><span class="bonus-tit"><svg data-i="gift"></svg>Incluso no plano</span><div class="bonus-blk"><b>Social media</b><ul class="bonus-list"><li><svg data-i="check"></svg><span>Organização do perfil no Instagram e no Facebook</span></li><li><svg data-i="check"></svg><span>Postagens semanais</span></li><li><svg data-i="check"></svg><span>Edição de fotos e vídeos dos seus serviços</span></li></ul></div><div class="bonus-blk"><b>Perfil no Google Meu Negócio</b><ul class="bonus-list"><li><svg data-i="check"></svg><span>Perfil criado e configurado</span></li><li><svg data-i="check"></svg><span>Informações comerciais, fotos e serviços organizados</span></li><li><svg data-i="check"></svg><span>Links de contato e estratégia para avaliações</span></li></ul></div><div class="bonus-blk"><b>Site profissional</b><ul class="bonus-list"><li><svg data-i="check"></svg><span>Site personalizado para o seu negócio</span></li><li><svg data-i="check"></svg><span>Domínio por 1 ano incluso</span></li><li><svg data-i="check"></svg><span>Integração com WhatsApp e SEO para o Google</span></li></ul></div></div>
+<div class="sol-price"><b>R$ 797</b><span class="per">/mês</span><em class="promo">Promoção</em></div>
+<p class="val-tit">Se contratasse separado, sairia:</p><ul class="val"><li><span>Gestão de anúncios (Meta Ads + Google Ads)</span><b><s>R$ 1.197</s></b></li><li><span>Social media</span><b><s>R$ 297</s></b></li><li><span>Perfil no Google Meu Negócio</span><b><s>R$ 397</s></b></li><li><span>Site profissional</span><b><s>R$ 497</s></b></li><li class="tot"><span>Tudo isso por</span><b>R$ 797/mês</b></li></ul>
+<p class="pay">Você paga o valor mensal. Se preferir, pode dividir em <b>2x de R$ 398,50</b> ao mês</p>
+<p class="vagas"><i></i>1 vaga disponível</p>
+<a class="btn wa" href="#" target="_blank" rel="noopener" data-msg="Olá, tudo bem? Estive olhando a proposta comercial e quero fechar o Nível 2 (Meta Ads + Google Ads + Meu Negócio + site) de R$ 797/mês."><svg data-i="wa"></svg>Quero este plano</a></div>
+</article>
+<div class="seta-evolucao" aria-hidden="true">evolução</div>
+<article class="sol glass sol-best rv">
+<span class="flag">Objetivo final</span><span class="nivel n3">Nível 3 · Escalar</span>
+<div class="sol-top"><div class="sol-ico"><svg data-i="layers"></svg></div><h3>Tudo funcionando para escalar</h3></div>
+<p class="sol-desc">Meta Ads, Google Ads e Google Meu Negócio trabalhando juntos, com foco em escalar o negócio.</p><p class="sol-para"><b>Para quem:</b> quer escalar: investir mais forte nas redes e na estrutura de vendas.</p>
+<p class="sol-sub">Gestão de anúncios</p>
+<ul><li><svg data-i="check"></svg><span>Criação dos anúncios no Meta Ads e no Google Ads</span></li><li><svg data-i="check"></svg><span>Acompanhamento diário das duas plataformas</span></li><li><svg data-i="check"></svg><span>Otimização constante, com foco em escalar</span></li><li><svg data-i="check"></svg><span>Relatórios semanais com os resultados</span></li><li><svg data-i="check"></svg><span>Suporte para dúvidas e informações importantes</span></li></ul>
+<div class="sol-foot"><div class="sol-bonus"><span class="bonus-tit"><svg data-i="gift"></svg>Incluso no plano</span><div class="bonus-blk"><b>Social media</b><ul class="bonus-list"><li><svg data-i="check"></svg><span>Organização do perfil no Instagram e no Facebook</span></li><li><svg data-i="check"></svg><span>Postagens semanais</span></li><li><svg data-i="check"></svg><span>Edição de fotos e vídeos dos seus serviços</span></li></ul></div><div class="bonus-blk"><b>Perfil no Google Meu Negócio</b><ul class="bonus-list"><li><svg data-i="check"></svg><span>Perfil criado e configurado</span></li><li><svg data-i="check"></svg><span>Informações comerciais, fotos e serviços organizados</span></li><li><svg data-i="check"></svg><span>Links de contato e estratégia para avaliações</span></li></ul></div><div class="bonus-blk"><b>Site profissional</b><ul class="bonus-list"><li><svg data-i="check"></svg><span>Site personalizado para o seu negócio</span></li><li><svg data-i="check"></svg><span>Domínio por 1 ano incluso</span></li><li><svg data-i="check"></svg><span>Integração com WhatsApp e SEO para o Google</span></li></ul></div><div class="bonus-blk"><b>Foco em escalar</b><ul class="bonus-list"><li><svg data-i="check"></svg><span>Estratégia para investir mais forte no Meta Ads e no Google Ads</span></li><li><svg data-i="check"></svg><span>Ferramentas como CRM e automações com IA</span></li></ul></div></div>
+<div class="sol-price"><b>R$ 997</b><span class="per">/mês</span><em class="promo">Promoção</em></div>
+<p class="val-tit">Se contratasse separado, sairia:</p><ul class="val"><li><span>Gestão de anúncios (Meta Ads + Google Ads)</span><b><s>R$ 1.197</s></b></li><li><span>Social media</span><b><s>R$ 297</s></b></li><li><span>Perfil no Google Meu Negócio</span><b><s>R$ 397</s></b></li><li><span>Site profissional</span><b><s>R$ 497</s></b></li><li><span>CRM e automações com IA</span><b>incluso</b></li><li class="tot"><span>Tudo isso por</span><b>R$ 997/mês</b></li></ul>
+<p class="pay">Você paga o valor mensal. Se preferir, pode dividir em <b>2x de R$ 498,50</b> ao mês</p>
+<p class="vagas"><i></i>1 vaga disponível</p>
+<a class="btn wa" href="#" target="_blank" rel="noopener" data-msg="Olá, tudo bem? Estive olhando a proposta comercial e quero fechar o Nível 3 (tudo funcionando para escalar) de R$ 997/mês."><svg data-i="wa"></svg>Quero este plano</a></div>
+</article>
+</div>
+<p class="cond-note rv">O valor investido na plataforma de anúncios é definido por cada empresa e pago direto na plataforma. Não é cobrado por mim.</p><div class="fecho-planos rv"><span class="kicker">Qual é o seu momento?</span><h3>No seu momento atual, qual nível faz sentido para você?</h3><p>Com um trabalho bem feito, dos dois lados, a gente consegue resultados. Já fizemos isso com diversas empresas, e a nossa especialidade é o seu segmento. Resultados variam de empresa para empresa, mas o caminho é sempre o mesmo: começar a converter.</p></div>
+  </div></section>
+
+<!-- 8 · TRANSPARÊNCIA (clara) -->
+<section id="transparencia" class="light"><div class="container"><div class="head rv"><h2 class="h2">Acompanhamento de verdade, <span class="hl">em cada etapa</span></h2><p class="lead">Anúncios estruturados com inteligência artificial e anos de experiência, acompanhados ao vivo num painel. Você sabe o que está acontecendo o tempo todo.</p></div><div class="ilus-grid"><article class="ilus lcard rv"><div class="ilus-img"><svg viewBox="0 0 320 180" role="img" aria-label="Estrutura de anúncios com inteligência artificial"><rect width="320" height="180" rx="14" fill="#eef6fb"/><g stroke="#0284c5" stroke-width="2" opacity=".55"><line x1="160" y1="90" x2="70" y2="40"/><line x1="160" y1="90" x2="250" y2="40"/><line x1="160" y1="90" x2="70" y2="140"/><line x1="160" y1="90" x2="250" y2="140"/></g><rect x="22" y="22" width="96" height="36" rx="10" fill="#fff"/><rect x="202" y="22" width="96" height="36" rx="10" fill="#fff"/><rect x="22" y="122" width="96" height="36" rx="10" fill="#fff"/><rect x="202" y="122" width="96" height="36" rx="10" fill="#fff"/><text x="70" y="45" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1a1a">Público</text><text x="250" y="45" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1a1a">Criativos</text><text x="70" y="145" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1a1a">Textos</text><text x="250" y="145" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1a1a">Orçamento</text><circle cx="160" cy="90" r="30" fill="#0284c5"/><text x="160" y="96" text-anchor="middle" fill="#fff" font-size="16" font-weight="800">IA</text></svg></div><h3>Estrutura com IA</h3><p>Os anúncios são montados com apoio de inteligência artificial e anos de experiência em marketing, para ter uma base mais forte desde o começo.</p></article><article class="ilus lcard rv"><div class="ilus-img"><svg viewBox="0 0 320 180" role="img" aria-label="Painel de anúncios em tempo real"><rect width="320" height="180" rx="14" fill="#eef6fb"/><rect x="12" y="12" width="296" height="34" rx="9" fill="#0284c5"/><text x="26" y="34" fill="#fff" font-size="13" font-weight="700">Painel ao vivo</text><circle cx="290" cy="29" r="5" fill="#4ade80"/><rect x="12" y="56" width="92" height="48" rx="9" fill="#fff"/><rect x="114" y="56" width="92" height="48" rx="9" fill="#fff"/><rect x="216" y="56" width="92" height="48" rx="9" fill="#fff"/><text x="24" y="74" fill="#5b6470" font-size="10">Mensagens</text><text x="24" y="94" fill="#1a1a1a" font-size="16" font-weight="800">128</text><text x="126" y="74" fill="#5b6470" font-size="10">Custo por lead</text><text x="126" y="94" fill="#1a1a1a" font-size="16" font-weight="800">R$ 3,68</text><text x="228" y="74" fill="#5b6470" font-size="10">Anúncios ativos</text><text x="228" y="94" fill="#1a1a1a" font-size="16" font-weight="800">6</text><rect x="12" y="116" width="296" height="52" rx="9" fill="#fff"/><polyline points="26,158 62,146 98,150 134,128 170,134 206,110 242,100 284,82" fill="none" stroke="#0284c5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="284" cy="82" r="4" fill="#0284c5"/></svg></div><h3>Painel em tempo real</h3><p>Acompanho cada anúncio ao vivo: quantas mensagens chegaram, quanto está o custo por lead e o que está funcionando agora.</p></article><article class="ilus lcard rv"><div class="ilus-img"><svg viewBox="0 0 320 180" role="img" aria-label="Relatório semanal"><rect width="320" height="180" rx="14" fill="#eef6fb"/><rect x="92" y="14" width="136" height="152" rx="12" fill="#fff" stroke="#cfe4f1"/><text x="160" y="40" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1a1a">Relatório semanal</text><rect x="112" y="110" width="14" height="36" rx="3" fill="#7dd3fc"/><rect x="134" y="92" width="14" height="54" rx="3" fill="#38bdf8"/><rect x="156" y="78" width="14" height="68" rx="3" fill="#0284c5"/><rect x="178" y="98" width="14" height="48" rx="3" fill="#0369a1"/><line x1="110" y1="58" x2="210" y2="58" stroke="#cfe4f1" stroke-width="3" stroke-linecap="round"/><line x1="110" y1="70" x2="190" y2="70" stroke="#cfe4f1" stroke-width="3" stroke-linecap="round"/><circle cx="252" cy="44" r="18" fill="#25d366"/><path d="M244 44l6 6 11-12" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>Relatórios semanais</h3><p>Toda semana você recebe um relatório claro, com os resultados, o que foi ajustado e o que vem a seguir.</p></article><article class="ilus lcard rv"><div class="ilus-img"><svg viewBox="0 0 320 180" role="img" aria-label="Suporte direto pelo WhatsApp"><rect width="320" height="180" rx="14" fill="#eef6fb"/><rect x="26" y="34" width="150" height="40" rx="14" fill="#e2e8f0"/><text x="42" y="59" font-size="13" fill="#1a1a1a">Tenho uma ideia!</text><rect x="144" y="92" width="150" height="40" rx="14" fill="#0284c5"/><text x="160" y="117" font-size="13" fill="#fff">Vamos conversar</text><circle cx="260" cy="150" r="0" /><rect x="26" y="146" width="90" height="0" rx="0" fill="none"/><circle cx="50" cy="38" r="0" fill="none"/></svg></div><h3>Suporte direto comigo</h3><p>Se tiver uma ideia ou uma dúvida, é só me chamar no WhatsApp. Você fala direto comigo, sem intermediários.</p></article></div></div></section>
+
+<!-- 9 · DÚVIDAS (escura) -->
+
+
+<!-- 10 · FECHAMENTO (clara) -->
+<section id="contato" class="light"><div class="container"><div class="close lcard rv"><div class="jh"><img src="img/logo-jh-nova.jpg" alt="Jeúde Henrique"></div><h2>Vamos fechar <span class="hl">uma parceria?</span></h2><p class="lead">Você fica informado o tempo todo, com alguém que sabe o que está fazendo e usa as melhores ferramentas para acompanhar cada anúncio. Algumas das empresas que já trabalharam comigo tiveram esse resultado. Você está a um passo de melhorar o seu posicionamento na internet.</p><a class="btn wa" href="#" target="_blank" rel="noopener" data-msg="Olhei a proposta de parceria e quero fechar com você."><svg data-i="wa"></svg>Quero fechar uma parceria</a><p class="small">Atendo negócios de todo o Brasil.</p></div></div></section>
+<section id="faq" class="dark">
+  <div class="container">
+    <div class="head rv">
+      <h2 class="h2">Ainda com <span class="hl">dúvidas?</span></h2>
+    </div>
+    <div class="faq rv"><details class="glass"><summary>O que é tráfego pago?</summary><p>É pagar para aparecer para as pessoas certas, no momento em que elas procuram o seu serviço. Não basta aparecer: a mensagem e o público precisam estar certos, senão o dinheiro vai embora sem venda.</p><p><b>Eu cuido dessa parte para o seu anúncio chegar a quem realmente pode comprar. Me chama no WhatsApp e a gente monta isso para o seu negócio.</b></p></details>
+<details class="glass"><summary>Vale a pena investir em tráfego pago?</summary><p>Depende do custo de cada contato e de quantos deles viram cliente. Com uma campanha bem estruturada, o custo por conversa fica baixo e cada cliente ajuda a pagar o investimento. Por isso acompanho o custo de cada conversa todos os dias e ajusto a campanha.</p><p><b>Se quiser saber se faz sentido para o seu negócio, me chama no WhatsApp e eu te mostro como seria a sua estrutura.</b></p></details>
+<details class="glass"><summary>Quanto preciso investir em anúncios?</summary><p>Cada negócio tem um cenário. Para começar, o ideal é ter ao menos R$ 500 por mês em cada plataforma. Esse valor é pago direto à Meta ou ao Google, separado da minha gestão.</p><p><b>Me conta quanto você pensa em investir e eu te indico o caminho mais inteligente para esse valor.</b></p></details>
+<details class="glass"><summary>Como funciona a verba de anúncios e o pagamento?</summary><p>São duas coisas separadas. A gestão é paga a mim, e a verba dos anúncios é paga direto à Meta ou ao Google. Eu não tenho acesso a esse dinheiro. Você escolhe como abastecer: sozinho, mensal, quinzenal ou semanal, e eu te ajudo a não deixar a campanha parar por falta de saldo.</p><p><b>Se tiver dúvida sobre isso, fala comigo no WhatsApp antes de começar.</b></p></details>
+<details class="glass"><summary>Meta Ads ou Google Ads: qual escolher?</summary><p>O Meta Ads atrai quem tem interesse no serviço e é o caminho mais acessível para começar. O Google Ads alcança quem já está procurando uma solução agora, com lead mais qualificado, mas exige um site e um investimento um pouco maior.</p><p><b>Se você está começando, eu te levo pelo Nível 1, com Meta Ads e social media. Se prefere começar pelo Google, com site, eu te levo pelo Nível 2. Qual faz mais sentido para você?</b></p></details>
+<details class="glass"><summary>O que é marketing digital e como ele ajuda a minha empresa?</summary><p>É usar as redes sociais e o Google para mostrar o seu serviço para quem está procurando. Para negócio local, isso é feito com Facebook, Instagram e Google Meu Negócio, e o cliente chama no WhatsApp.</p><p><b>Eu organizo esse caminho para que quem encontra o seu negócio vire cliente. Me chama para a gente conversar.</b></p></details>
+<details class="glass"><summary>Em quanto tempo vejo os primeiros resultados?</summary><p>Depende do segmento, da região e do investimento. Em muitos casos, as primeiras conversas chegam na primeira semana, e os fechamentos aparecem ao longo dos dias. Por isso sugiro acompanhar pelo menos 3 meses.</p><p><b>Nesse período você acompanha tudo pelo painel e recebe relatório toda semana, sem ficar no escuro.</b></p></details>
+<details class="glass"><summary>Vou conseguir ter resultado e vender?</summary><p>Com uma boa estrutura de anúncios, um posicionamento forte e um bom atendimento no WhatsApp, o resultado aparece. Cada negócio tem o seu ritmo, e os resultados variam de empresa para empresa.</p><p><b>Eu acompanho de perto para chegar lá. Se quiser ver casos parecidos com o seu, é só me pedir no WhatsApp.</b></p></details>
+<details class="glass"><summary>Quanto tempo leva para tudo ficar pronto?</summary><p>Do meu lado, a estrutura costuma ficar pronta em até 24 horas, e no máximo em 3 dias. Algumas etapas dependem da Meta ou do Google, como confirmar a conta, e nesses casos o prazo depende da resposta deles.</p><p><b>Eu te aviso em cada etapa, para você não ficar no escuro.</b></p></details>
+<details class="glass"><summary>O que preciso enviar para começar?</summary><p>Algumas confirmações dependem de você, como o seu e-mail e a verificação que a Meta pode pedir. Depois, peço permissão para gerenciar a sua conta de anúncios. Nenhuma senha é compartilhada com terceiros, e os seus dados são confidenciais.</p><p><b>Na conversa inicial eu passo o passo a passo completo.</b></p></details>
+<details class="glass"><summary>Você atende na minha região?</summary><p>Atendo negócios de todo o Brasil e já atendi clientes em outros países, como Portugal. A distância não é um problema para o meu trabalho.</p><p><b>Me conta onde está o seu negócio e eu te mostro como a campanha pode chegar até os seus clientes.</b></p></details>
+<details class="glass"><summary>Como fechamos a parceria?</summary><p>Você escolhe o nível que faz sentido para o momento da sua empresa e fala comigo no WhatsApp. Antes de começar, eu faço algumas perguntas para entender o seu negócio. Todo o trabalho é feito com contrato, com garantias para as duas partes.</p><p><b>Quer começar? Me chama no WhatsApp e a gente escolhe o seu nível juntos.</b></p></details></div></div></section><footer>
+  <div class="container">
+    <img src="img/jh-company.png" alt="JH Company">
+    <span>© 2026 Jeúde Henrique. Todos os direitos reservados.</span>
+  </div>
+</footer>
+
+
+<script>
+// WhatsApp: troque SEU-NUMERO pelo seu número com DDI e DDD (ex.: 5521999999999)
+var WHATSAPP = 'https://api.whatsapp.com/send?phone=SEU-NUMERO&text=' + encodeURIComponent('Olá, vi a proposta de parceria e gostaria de mais informações.');
+document.querySelectorAll('a.wa, a.wa-float').forEach(function(a){a.href=a.dataset.msg?('https://api.whatsapp.com/send?phone=SEU-NUMERO&text='+encodeURIComponent(a.dataset.msg)):WHATSAPP});
+
+// Ícones
+var P={
+ wa:'<path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.28-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.48-8.41Z" fill="currentColor" stroke="none"/>',
+ check:'<path d="M20 6 9 17l-5-5"/>',
+ target:'<circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/>',
+ trend:'<path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/>',
+ line:'<path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/>',
+ file:'<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4M16 13H8M16 17H8M10 9H8"/>',
+ card:'<rect width="20" height="14" x="2" y="5" rx="2"/><path d="M2 10h20"/>',
+ refresh:'<path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/>',
+ megaphone:'<path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/>',
+ search:'<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>',
+ gift:'<rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/>',
+ layers:'<path d="m12 2 9 5-9 5-9-5 9-5z"/><path d="m3 12 9 5 9-5"/><path d="m3 17 9 5 9-5"/>',
+ pin:'<path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>',
+ share:'<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/>',
+ globe:'<circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>'
+};
+document.querySelectorAll('svg[data-i]').forEach(function(s){
+  var wa = s.dataset.i === 'wa';
+  s.setAttribute('viewBox','0 0 24 24');
+  s.setAttribute('aria-hidden','true');
+  if (wa) { s.setAttribute('fill','currentColor'); s.setAttribute('stroke','none'); }
+  else { s.setAttribute('fill','none'); s.setAttribute('stroke','currentColor'); s.setAttribute('stroke-width','2'); s.setAttribute('stroke-linecap','round'); s.setAttribute('stroke-linejoin','round'); }
+  s.innerHTML=P[s.dataset.i]||'';
+});
+
+// Faixa de logos: duplica para loop contínuo
+(function(){
+  var t=document.querySelector('#clientes .logos');if(!t)return;
+  var o=[].slice.call(t.children);
+  o.forEach(function(s){var c=s.cloneNode(true);c.setAttribute('aria-hidden','true');t.appendChild(c)});
+  t.style.setProperty('--dur',(o.length*4)+'s');
+})();
+// Carrosséis: duplica os cards para loop contínuo
+document.querySelectorAll('.carousel .track').forEach(function(t){
+  var o=[].slice.call(t.children);
+  o.forEach(function(s){var c=s.cloneNode(true);c.setAttribute('aria-hidden','true');t.appendChild(c)});
+});
+
+// Carrosséis: andam sozinhos e podem ser arrastados
+(function(){
+  var wraps=[].slice.call(document.querySelectorAll('.carousel,.lmq'));
+  wraps.forEach(function(w){
+    var t=w.querySelector('.track')||w.querySelector('.logos');
+    if(!t) return;
+    var st={paused:false,drag:false,x:0,start:0,pos:0,timer:null,speed:0.6};
+    function half(){ var k=t.children; if(k.length<2) return t.scrollWidth; return k[k.length/2].offsetLeft-k[0].offsetLeft; }
+    function wrap(){ var h=half(); if(!h) return; if(st.pos>=h) st.pos-=h; else if(st.pos<=0) st.pos+=h; w.scrollLeft=st.pos; }
+    function tick(){
+      if(st.paused||st.drag){
+        // deslizado com o dedo ou arrastado: segue a posição real e mantém o loop
+        st.pos=w.scrollLeft;
+        var hh=half();
+        if(hh){ if(st.pos>=hh){ st.pos-=hh; w.scrollLeft=st.pos; } else if(st.pos<=0){ st.pos+=hh; w.scrollLeft=st.pos; } }
+      }
+      else { st.pos+=st.speed; wrap(); }
+      requestAnimationFrame(tick);
+    }
+    function pause(ms){ st.paused=true; clearTimeout(st.timer); st.timer=setTimeout(function(){st.paused=false;},ms||2000); }
+    w.addEventListener('pointerdown',function(e){
+      if(e.pointerType!=='mouse'){ pause(4000); return; }
+      st.drag=true; st.x=e.clientX; st.start=st.pos=w.scrollLeft; w.classList.add('drag');
+    });
+    w.addEventListener('pointermove',function(e){
+      if(!st.drag) return;
+      st.pos=st.start-(e.clientX-st.x); w.scrollLeft=st.pos; wrap();
+    });
+    function end(){ if(!st.drag) return; st.drag=false; w.classList.remove('drag'); pause(1500); }
+    w.addEventListener('pointerup',end);
+    w.addEventListener('pointercancel',end);
+    w.addEventListener('pointerleave',end);
+    w.addEventListener('wheel',function(){ pause(2500); },{passive:true});
+    w.addEventListener('touchstart',function(){ pause(4000); },{passive:true});
+    w.addEventListener('mouseenter',function(){ st.paused=true; });
+    w.addEventListener('mouseleave',function(){ if(!st.drag){ st.paused=false; } });
+    requestAnimationFrame(tick);
+  });
+})();
+
+// Animação ao rolar
+(function(){
+  var els=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('on')});return;}
+  var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target);}})},{threshold:.1,rootMargin:'0px 0px -40px 0px'});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
